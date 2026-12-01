@@ -1,5 +1,7 @@
 # Adidas 2021 Sales Performance Analysis
 
+I cleaned Adidas sales data in Excel, analyzed sales and profitability in SQLite, and built an interactive Tableau dashboard to compare performance across regions and retailers.
+
 ### Excel | SQL | Tableau
 
 ## Project Overview
