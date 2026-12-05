@@ -66,5 +66,3 @@ After the correction, my SQL revenue total matched the $95.93M calculated in Exc
 
 ## What I Learned
 One thing this project taught me was that having the highest sales doesn't always mean being the most profitable. I also got more comfortable using SQL to work with data and Tableau to turn my findings into charts that are easier to understand.
-
-This project uses a sample Adidas sales dataset for educational purposes. The results do not represent Adidas' official financial performance.
